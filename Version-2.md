@@ -10,6 +10,8 @@ It always pained me to force people to write JS on the backend, since so many pe
 
 When pip worked, I naturally wondered if Django could work as well. Being curious about how far I could take this, I've attempted (and almost succeeded) at getting Django to work, and it only needs some fixes to reloading. It currently uses SQLite as a database, but doesn't persist inside the sandbox or across sessions.
 
+![Django in HTMX Playground](https://github.com/lassebomh/htmx-playground/assets/31809070/31180f9b-34cf-4b5c-bfc6-f1eee504ce26)
+
 ## DOM Diff
 
 The DOM Diff panel shows a inline diff editor whenever changes to the DOM occur. 
@@ -29,3 +31,7 @@ The DOM Diff panel shows a inline diff editor whenever changes to the DOM occur.
  - I'll probably end up using a fallback editor, since it just want mobile to allow smaller tweaks & changes, but mostly viewing code and playing around in the sandboxes.
 
  - Service workers being a requirement is great for making the mock-browser act almost exactly like a real browser. The caveat is that service workers are disabled in Firefox private mode and Brave, if I remember correctly.
+
+## Final remarks
+
+I'm planning on moving the site to a real domain, but keep a fork of the v1 on https://lassebomh.github.io/htmx-playground/
